@@ -1,0 +1,2 @@
+mean(cur_mfs) = 0.011435
+mean(cur_b)   = 0.410466
